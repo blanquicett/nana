@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un ramo para ti</title>
+<meta name="claude:search" content="Una página animada que regala un ramo de flores muy lleno: primero aparece un sobre con un mensaje y, al tocarlo, el ramo se arma solo. Crecen tallos y follaje, el papel lo envuelve, se abren rosas rojas y blancas, girasoles y lirios que pasan de capullo a flor, llegan mariposas y al final el ramo se puede girar 360 grados arrastrándolo. Cielo nocturno con estrellas, luciérnagas, corazones y pétalos que caen; funciona en computadora y celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky"></div>
+
+<main id="stage">
+  <header id="head">
+    <h1 id="ttl">Para ti</h1>
+    <p id="sub">Girasoles para tu alegría y porque te gustan, lirios para tu calma y rosas para todo lo que siento por ti nana.</p>
+  </header>
+  <div id="wrap" tabindex="-1">
+    <div id="glow"></div>
+    <svg id="bq" viewBox="0 0 600 820" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Ramo de girasoles, lirios, rosas rojas y blancas con follaje, que se puede girar">
+      <defs>
+        <radialGradient id="gr" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="46"><stop offset="0" stop-color="#43030e"/><stop offset=".4" stop-color="#930b22"/><stop offset=".78" stop-color="#cf1f3c"/><stop offset="1" stop-color="#ec5068"/></radialGradient>
+        <radialGradient id="gw" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="46"><stop offset="0" stop-color="#b3a089"/><stop offset=".4" stop-color="#e4d9c9"/><stop offset=".78" stop-color="#f9f5ee"/><stop offset="1" stop-color="#ffffff"/></radialGradient>
+        <linearGradient id="gs" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d47d00"/><stop offset=".45" stop-color="#ffc414"/><stop offset="1" stop-color="#ffe46a"/></linearGradient>
+        <linearGradient id="gs2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a95600"/><stop offset="1" stop-color="#eaa000"/></linearGradient>
+        <radialGradient id="gc"><stop offset="0" stop-color="#2a1405"/><stop offset=".6" stop-color="#4b2a0c"/><stop offset=".9" stop-color="#6e4314"/><stop offset="1" stop-color="#3a1f07"/></radialGradient>
+        <linearGradient id="gl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c2185b"/><stop offset=".3" stop-color="#ef5f92"/><stop offset=".62" stop-color="#fbc6d9"/><stop offset="1" stop-color="#fffafc"/></linearGradient>
+        <linearGradient id="gb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4a8838"/><stop offset=".45" stop-color="#9cc27a"/><stop offset=".85" stop-color="#f2c4d4"/><stop offset="1" stop-color="#fde8ef"/></linearGradient>
+        <linearGradient id="gf" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1d5a2a"/><stop offset="1" stop-color="#46a04e"/></linearGradient>
+        <linearGradient id="gf2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#133f25"/><stop offset="1" stop-color="#2e7a44"/></linearGradient>
+        <linearGradient id="ge" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#55857b"/><stop offset="1" stop-color="#a5cbbd"/></linearGradient>
+        <linearGradient id="gpB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c97d92"/><stop offset="1" stop-color="#f4d3db"/></linearGradient>
+        <linearGradient id="gt" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d9cfc6"/><stop offset="1" stop-color="#fffaf5"/></linearGradient>
+        <linearGradient id="gpF" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c47387"/><stop offset=".42" stop-color="#f6d6de"/><stop offset=".58" stop-color="#fbe6eb"/><stop offset="1" stop-color="#be6c81"/></linearGradient>
+        <linearGradient id="grb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a0a24"/><stop offset=".5" stop-color="#cf2350"/><stop offset="1" stop-color="#7a0a24"/></linearGradient>
+      </defs>
+      <g id="root"></g>
+    </svg>
+    <div id="ff"></div>
+  </div>
+</main>
+
+<div id="intro">
+  <div class="in">
+    <h2 id="itl">Tengo algo para ti</h2>
+    <button id="env" type="button" aria-label="Abrir el sobre">
+      <span class="e-back"></span>
+      <span class="e-letter">Para ti nana,con mucho amor</span>
+      <span class="e-front"></span>
+      <span class="e-flap"></span>
+      <span class="seal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+    </button>
+    <p class="hint">Toca el sobre para abrirlo</p>
+  </div>
+</div>
+
+<div id="flash"></div>
+<div id="bar">
+  <span id="hint"><i aria-hidden="true">‹</i>Puedes girar las flores en 360<i aria-hidden="true">›</i></span>
+  <button id="again" type="button" aria-label="Ver de nuevo">&#8635; Repetir</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
